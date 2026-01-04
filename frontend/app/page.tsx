@@ -20,7 +20,7 @@ export default function HomePage() {
       <div className="max-w-6xl w-full">
         {/* Hero Section */}
         <div className="text-center mb-16 animate-fade-in">
-          <h1 className="text-6xl font-bold mb-4 bg-gradient-to-r from-blue-400 to-purple-500 text-transparent bg-clip-text">
+          <h1 className="text-6xl font-bold mb-4 bg-linear-to-r from-blue-400 to-purple-500 text-transparent bg-clip-text">
             DevSync
           </h1>
           <p className="text-2xl text-gray-300 mb-8">
@@ -32,7 +32,7 @@ export default function HomePage() {
           </p>
           <button
             onClick={() => router.push('/auth/signin')}
-            className="bg-gradient-to-r from-blue-500 to-purple-600 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:scale-105 transform transition-all shadow-lg hover:shadow-xl"
+            className="bg-linear-to-r from-blue-500 to-purple-600 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:scale-105 transform transition-all shadow-lg hover:shadow-xl"
           >
             Get Started Free
           </button>

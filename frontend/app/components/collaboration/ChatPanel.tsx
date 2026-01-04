@@ -81,7 +81,7 @@ export default function ChatPanel({ sessionId, socket }: ChatPanelProps) {
             <img
               src={message.userAvatar || `https://ui-avatars.com/api/?name=${message.userName}`}
               alt={message.userName}
-              className="w-8 h-8 rounded-full flex-shrink-0"
+              className="w-8 h-8 rounded-full shrink-0"
             />
             <div
               className={`flex-1 max-w-xs ${

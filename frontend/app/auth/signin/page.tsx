@@ -13,7 +13,7 @@ export default function SignInPage() {
     <div className="min-h-screen flex items-center justify-center p-4">
       <div className="glass p-8 rounded-2xl w-full max-w-md animate-fade-in">
         <div className="text-center mb-8">
-          <h1 className="text-4xl font-bold mb-2 bg-gradient-to-r from-blue-400 to-purple-500 text-transparent bg-clip-text">
+          <h1 className="text-4xl font-bold mb-2 bg-linear-to-r from-blue-400 to-purple-500 text-transparent bg-clip-text">
             Welcome to DevSync
           </h1>
           <p className="text-gray-400">Sign in to start collaborating</p>
