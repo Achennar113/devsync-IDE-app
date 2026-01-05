@@ -1,0 +1,3 @@
+
+a="ak"
+print(ak)
